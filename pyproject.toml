@@ -10,11 +10,11 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = "AGPL-3.0-or-later"
 authors = [{ name = "Pedro Sordo Martínez" }]
-dependencies = ["numpy>=1.26", "scipy>=1.15"]
+dependencies = ["numpy>=1.26,<3", "scipy>=1.15,<2"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8"]
-hf = ["pyscf>=2.6"]
+hf = ["pyscf>=2.6,<3"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
